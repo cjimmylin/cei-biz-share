@@ -162,9 +162,9 @@
    "in_set": "No",
    "set_start": null,
    "pages": null,
-   "words": 6990,
-   "revised": "2026-12-07",
-   "revision": "Weekly scan of Dec 7: an AI evaluation course (Dec 11), Mozilla fellowship letters of intent (Dec 17), IASEAI financial aid and the Geneva AI Summit call for input (Dec 18), Berkman Klein fellowships (Jan 8), SPAR fellows (Jan 13), ICML position papers (Jan 14) and SPT 2027 (Jan 15); new faith-and-AI convenings",
+   "words": 8321,
+   "revised": "2026-12-14",
+   "revision": "Weekly scan of Dec 14: Mozilla letters of intent (Dec 17), TrustNLP (Jan 5), the Oxford Visiting Fellowship reopened (Jan 18), a Cambridge digital-minds fellowship (Jan 31), OpenAI research credits; new convenings incl. a Rome conference with labs (Apr 28-30) and a proposed moral-reasoning benchmark",
    "live": "",
    "pdf": "",
    "markdown": "https://github.com/cjimmylin/cei-biz-share/blob/main/source/OPPORTUNITIES.md",
@@ -300,5 +300,5 @@
    "documents": "Plan, Brief, Technical brief, Budget"
   }
  ],
- "generated": "2026-12-07"
+ "generated": "2026-12-14"
 }
